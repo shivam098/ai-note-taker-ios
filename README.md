@@ -1,5 +1,12 @@
 # AI Note Taker — iOS
 
+> **Merged into Phone Memory.** On iPhone, AI Note Taker's lists, tasks, notes and
+> subtasks now live in the [Phone Memory](https://github.com/shivam098/phone-memory-assistant)
+> iOS app, which adds speak-to-organize capture: say a thought and it is filed as a
+> task, note, reminder or "Later" item automatically, from the Action button, Lock
+> Screen, Control Center, widgets or Siri. New iPhone work happens there; this
+> scaffold stays for reference.
+
 Native iPhone app (Swift + SwiftUI) for AI Note Taker — a tasks + notes +
 nested lists app with a dark, violet-accented design.
 
